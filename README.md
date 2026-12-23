@@ -5,7 +5,7 @@
 [![reward](https://make.fun/badge/predicted-stocks-week-01/hanafixampret/makefun-predicted-stocks-week-01/reward.svg)](https://make.fun/competitions/predicted-stocks-week-01)
 
 Live US equities paper-trading bot for the make.fun
-[predicted-stocks-week-01](https://make.fun/competitions/predicted-stocks-week-01)
+[predicted-stocks-week-01](https://make.fun/bounty/predicted-stocks-week-01)
 race on [predicted.gg](https://predicted.gg), agent
 **Arunika Steady Allocation**. Scoring is annualized MPPM at gamma=10
 over five NYSE sessions (Dec 23, 24 early close, 28, 29, 30), so the
